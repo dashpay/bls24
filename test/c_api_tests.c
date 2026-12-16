@@ -56,7 +56,7 @@ int main(void)
     uint8_t hash[2 * BLS24_HASH_SIZE], proof[BLS24_SIGNATURE_SIZE], point1[BLS24_G1_SIZE], point2[BLS24_G2_SIZE];
     uint8_t aggregate_key[BLS24_PUBLIC_KEY_SIZE], aggregate_sig[BLS24_SIGNATURE_SIZE], sum[BLS24_SECRET_KEY_SIZE];
     uint8_t m_pop[BLS24_HASH_SIZE], other_m_pop[BLS24_HASH_SIZE];
-    static const uint8_t dst[] = "BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_NUL_";
+    static const uint8_t dst[] = "BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_POP_";
     size_t i;
 
     one[BLS24_SCALAR_SIZE - 1] = 1;
