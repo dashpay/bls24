@@ -27,7 +27,7 @@ out.append("struct HashVector { const char* message; bool pop; const char* point
 out.append("static const HashVector HASH_VECTORS[] = {")
 for line in section("hash_to_curve"):
     message, dst, point = line.split()
-    out.append('    {"%s", %s, "%s"},' % ("" if message == '""' else message, "true" if "POP" in dst else "false", point))
+    out.append('    {"%s", %s, "%s"},' % ("" if message == '""' else message, "true" if dst.startswith("BLS_POP_") else "false", point))
 out.append("};")
 keys = section("keys and signatures")
 out.append("struct KeyVector { const char* secret; const char* pk; const char* hash; const char* sig; const char* pop; };")
