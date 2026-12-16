@@ -1,7 +1,7 @@
 # What this tree is made of. One "name value" pair a line; CI checks the
 # lines it can check against the tree.
 
-library 0.1.0
+library 1.0.0
 # Not tagged. MAJOR changes when a byte of an existing vector changes.
 
 relic_subtree_commit 506008245a6fdbeb889ec41f342430021bfb58f8
