@@ -58,7 +58,7 @@ B = 1
 # The cofactor is cleared by 1 - x, which maps every point of E(F_p) into G1
 H_EFF = 1 - X
 
-SIG_DST = b"BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_NUL_"
+SIG_DST = b"BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_POP_"
 POP_DST = b"BLS_POP_BLS24509G1_XMD:SHA-384_SVDW_RO_POP_"
 
 # Security level in bits, which sets the length of hash_to_field's output
@@ -371,7 +371,7 @@ def registration_m_pop(secret, chain_id=TEST_CHAIN_ID, anchor=TEST_PROTX):
 
 
 def keygen(seed):
-    """KeyGen of the IETF BLS signature draft (draft-irtf-cfrg-bls-signature-06, section 2.3) with SHA-512 as its H
+    """KeyGen of the IETF BLS signature draft (draft-irtf-cfrg-bls-signature-07, section 2.3) with SHA-512 as its H
     and this curve's r: HKDF-SHA-512, the salt H("BLS-SIG-KEYGEN-SALT-") that the draft names, L = 77, an empty key_info. The draft's H has to give at least ceil(log2(r))
     bits (section 2.2), which are 409 here: SHA-512, where the message mapping has SHA-384. Returns the secret key and
     the salt, PRK and OKM of the last round. The seed is at least 32 bytes."""
@@ -1582,7 +1582,7 @@ def message_markdown(messages):
 # no wire object is big-endian hex of the stated width. "reference_only" holds values of this script that an
 # implementation has no call for (the steps inside the message mapping, the number an id is).
 SUITE_NAME = "bls24-509"
-SUITE_FORMAT = 2
+SUITE_FORMAT = 3
 REASONS = ("wrong_size", "not_compressed", "infinity_with_sign", "infinity_not_zero", "coordinate_not_below_p", "not_on_curve",
            "not_in_subgroup", "is_infinity", "secret_zero", "secret_not_below_r", "id_zero", "id_repeated", "message_repeated",
            "not_verified", "seed_too_short")

@@ -33,8 +33,9 @@ inline constexpr size_t G1_SIZE{64};
 //! A point of G2, compressed: a public key
 inline constexpr size_t G2_SIZE{256};
 
-//! Domain separation of the message mapping, in the form of the IETF BLS signature drafts
-inline constexpr std::string_view SIG_DST{"BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_NUL_"};
+//! Domain separation of a signature: the ciphersuite ID of the proof-of-possession scheme in the form of
+//! draft-irtf-cfrg-bls-signature-07, section 4.1
+inline constexpr std::string_view SIG_DST{"BLS_SIG_BLS24509G1_XMD:SHA-384_SVDW_RO_POP_"};
 //! Domain separation of a proof of possession of a secret key
 inline constexpr std::string_view POP_DST{"BLS_POP_BLS24509G1_XMD:SHA-384_SVDW_RO_POP_"};
 

@@ -179,7 +179,7 @@ const char* bls24_status_name(bls24_status status)
     return "unknown";
 }
 
-const char* bls24_version(void) { return "0.1.0"; }
+const char* bls24_version(void) { return "1.0.0"; }
 
 bls24_status bls24_group_order(uint8_t* out)
 {

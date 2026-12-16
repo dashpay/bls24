@@ -21,7 +21,7 @@
           "id": "encoding/g1_decode/01",
           "description": "a point of the group",
           "input": {
-            "encoding": "ac8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "aa893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "output": {
             "infinity": false
@@ -31,7 +31,7 @@
           "id": "encoding/g1_decode/02",
           "description": "the same abscissa with the other ordinate",
           "input": {
-            "encoding": "8c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "8a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "output": {
             "infinity": false
@@ -60,7 +60,7 @@
           "id": "encoding/g1_decode/05",
           "description": "one byte short",
           "input": {
-            "encoding": "ac8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc31"
+            "encoding": "aa893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad6"
           },
           "valid": false,
           "reason": "wrong_size"
@@ -69,7 +69,7 @@
           "id": "encoding/g1_decode/06",
           "description": "one byte long",
           "input": {
-            "encoding": "ac8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc315800"
+            "encoding": "aa893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d00"
           },
           "valid": false,
           "reason": "wrong_size"
@@ -157,7 +157,7 @@
           "id": "encoding/g1_flags/00",
           "description": "flags 000 (0x00) on the abscissa of a point of the group",
           "input": {
-            "encoding": "0c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "0a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "not_compressed"
@@ -166,7 +166,7 @@
           "id": "encoding/g1_flags/01",
           "description": "flags 001 (0x20) on the abscissa of a point of the group",
           "input": {
-            "encoding": "2c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "2a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "not_compressed"
@@ -175,7 +175,7 @@
           "id": "encoding/g1_flags/02",
           "description": "flags 010 (0x40) on the abscissa of a point of the group",
           "input": {
-            "encoding": "4c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "4a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "not_compressed"
@@ -184,7 +184,7 @@
           "id": "encoding/g1_flags/03",
           "description": "flags 011 (0x60) on the abscissa of a point of the group",
           "input": {
-            "encoding": "6c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "6a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "not_compressed"
@@ -193,7 +193,7 @@
           "id": "encoding/g1_flags/04",
           "description": "flags 100 (0x80) on the abscissa of a point of the group",
           "input": {
-            "encoding": "8c8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "8a893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "output": {
             "infinity": false
@@ -203,7 +203,7 @@
           "id": "encoding/g1_flags/05",
           "description": "flags 101 (0xa0) on the abscissa of a point of the group",
           "input": {
-            "encoding": "ac8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "aa893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "output": {
             "infinity": false
@@ -213,7 +213,7 @@
           "id": "encoding/g1_flags/06",
           "description": "flags 110 (0xc0) on the abscissa of a point of the group",
           "input": {
-            "encoding": "cc8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "ca893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "infinity_not_zero"
@@ -222,7 +222,7 @@
           "id": "encoding/g1_flags/07",
           "description": "flags 111 (0xe0) on the abscissa of a point of the group",
           "input": {
-            "encoding": "ec8aca9d3566af0075fd271fff76a0cf943513a8ca6ab8e0aed0390997e5d3eafc0d8b29b25f370b0730a3c5d0fa47f705bc266b91cf5254921795c846dc3158"
+            "encoding": "ea893d8117398f7856653e938f1a5a41d9f6bd6a83b775382bc80af602013e2ac5f3032b8ecef736a4fea13ea1ac5940e5e3a296d76eb0d2c2f03649d26ad62d"
           },
           "valid": false,
           "reason": "infinity_with_sign"
