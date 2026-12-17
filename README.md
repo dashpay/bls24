@@ -18,6 +18,14 @@ or secure", and does not consider side channels unless it says so. The
 operations on secrets in this library are described one by one below; none of
 them is constant time from end to end.
 
+**Place in Dash.** Dash Core vendors this library as a git subtree at `src/bls24`
+(dashpay/dash#8389). It is an interim source: in the long term Dash Core is to
+take BLS24-509 from [dashpay/base-sdk](https://github.com/dashpay/base-sdk),
+which it cannot consume yet. This repository exists so that the code that uses
+the curve can be merged and tested until then. The encodings, the signature
+scheme and the vectors are specified in dashpay/dips#200 and dashpay/dips#201,
+not here.
+
 ## The curve
 
 The name "BLS24-509" is used for more than one curve. This one has the seed
